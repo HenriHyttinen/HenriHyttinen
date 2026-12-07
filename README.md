@@ -1,77 +1,101 @@
 # Henri Hyttinen
 
-Software Developer | Full-Stack & Backend  
+**Software Developer | AI Systems | 3D & Real-Time Technologies**
+
 Kuopio, Finland
 
-I build practical software systems that combine backend services, data models, and modern web interfaces. My projects focus on solving real operational problems rather than building simple demos.
+[Website](https://mainingit.com) · [LinkedIn](https://www.linkedin.com/in/henri-hyttinen-1859503b3/) · [Email](mailto:henri_hyttinen@hotmail.com)
 
-My background in entrepreneurship and operational environments has shaped my interest in systems that support real workflows, automation, and data-driven decision making.
+## About
 
-I’m particularly interested in:
-- backend systems
-- SaaS applications
-- operational tools and workflow software
-- practical applications of AI
+I'm a software developer and entrepreneur working across full-stack development, local AI systems, industrial 3D visualization and real-time technologies.
 
----
+My background in entrepreneurship and operational environments influences how I approach software development, with a particular interest in business processes, automation, system architecture and tools that people can use in their everyday work.
 
-## Selected Projects
+I enjoy building complete systems, from backend infrastructure and data models to user interfaces, visual experiences and deployment.
 
-### FieldOps Observation & Incident Reporting System
-SaaS-style operational reporting application where users can report observations, create tasks from those observations, and track resolution workflows.
+## Current Work
 
-Includes role-based access, dashboard metrics, activity history, attachments, and a React frontend integrated with a FastAPI backend.
+### Industrial Software & Digital Solutions
 
-https://github.com/HenriHyttinen/fieldops-app
+Developing web platforms, multilingual content management systems and technical product visualizations for industrial applications.
 
----
+Working with Next.js, TypeScript, React, Payload CMS, PostgreSQL and Blender.
 
-### i-love-shopping
-Full-stack e-commerce platform built with Django and PostgreSQL.
+### Local AI Systems
 
-Includes authentication, order management, admin tooling, security hardening, and containerized deployment. The project focuses on realistic commerce workflows and backend architecture.
+Building a modular local AI platform for running language models, specialized agents, research workflows and automation on dedicated GPU hardware.
 
-https://github.com/HenriHyttinen/i-love-shopping
+Current areas of development include:
 
----
+- Local LLM inference and performance optimization
+- Agent orchestration and tool integration
+- Research and data analysis systems
+- AI infrastructure and resource management
+- Automated content production workflows
 
-### Numbers Don't Lie
-Health and nutrition platform combining analytics, meal planning, and an AI assistant.
+### 3D & Real-Time Development
 
-Built with FastAPI and React. The system integrates nutritional analysis, vector search, and conversational interaction with user data.
+Developing technical animations, product visualizations and real-time interactive systems using Blender and Unreal Engine.
 
-https://github.com/HenriHyttinen/Ai-assistant
+My personal projects also explore multiplayer architecture, character systems, gameplay mechanics and procedural workflows.
 
----
+## Selected Public Projects
 
-## Technologies
+### [FieldOps — Observation & Incident Reporting](https://github.com/HenriHyttinen/fieldops-app)
 
-**Languages**
+An operational reporting platform for managing observations, incidents, assigned tasks and resolution workflows.
 
-JavaScript • Python • Go • SQL • C/C++
+Includes role-based access, dashboard metrics, activity history and attachments.
 
-**Backend & Frameworks**
+**Stack:** Python, FastAPI, React, PostgreSQL, SQLAlchemy
 
-FastAPI • Django • Node.js • REST APIs
+### [i-love-shopping](https://github.com/HenriHyttinen/i-love-shopping)
 
-**Frontend**
+A full-stack e-commerce application covering shopping carts, checkout, order management, administration and application security.
 
-React
+**Stack:** Python, Django, PostgreSQL, Docker
 
-**Data & Infrastructure**
+### [Numbers Don't Lie](https://github.com/HenriHyttinen/Ai-assistant)
 
-PostgreSQL • Docker • Git
+A health and nutrition platform combining meal planning, nutritional analytics and a conversational AI assistant.
 
-**AI**
+**Stack:** Python, FastAPI, React, vector search
 
-AI integration • Vector embeddings
+## Technologies & Tools
 
----
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, Go, SQL, C/C++ |
+| Frontend | Next.js, React, Tailwind CSS |
+| Backend | FastAPI, Django, Node.js, REST APIs |
+| Content Management | Payload CMS |
+| Data & Infrastructure | PostgreSQL, SQLite, Docker, Linux, WSL2, Git, Vercel |
+| Artificial Intelligence | Qwen, Basalt, PyTorch, CUDA, local LLMs, vector embeddings |
+| 3D & Real-Time | Blender, Unreal Engine |
+| Development Practices | Automated testing, system architecture, technical documentation |
+
+## Research & Experimentation
+
+Beyond commercial software development, I explore:
+
+- Local AI infrastructure and heterogeneous computing
+- Specialized AI agents and autonomous workflows
+- GPU performance and energy efficiency
+- Financial data analysis and research automation
+- Procedural 3D content and animation systems
+- Multiplayer game architecture
+
+## Mainingit
+
+My company and independent development portfolio.
+
+Software development, AI systems and technical visualization.
+
+[mainingit.com](https://mainingit.com)
 
 ## Contact
 
-LinkedIn  
-https://www.linkedin.com/in/henri-hyttinen-1859503b3/
+**LinkedIn:** [Henri Hyttinen](https://www.linkedin.com/in/henri-hyttinen-1859503b3/)
 
-Email  
-henri_hyttinen@hotmail.com
+**Email:** [henri_hyttinen@hotmail.com](mailto:henri_hyttinen@hotmail.com)
